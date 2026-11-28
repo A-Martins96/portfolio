@@ -21,6 +21,19 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=JetBrains+Mono:wght@400..600&display=swap">
 <link rel="stylesheet" href="style.css">
+<script>
+  // Abertura animada só na primeira visita da sessão e só para quem não pediu menos movimento.
+  (function () {
+    var d = document.documentElement;
+    d.classList.add("js");
+    try {
+      if (!matchMedia("(prefers-reduced-motion: reduce)").matches && !sessionStorage.getItem("am-intro")) {
+        d.classList.add("intro-on");
+        sessionStorage.setItem("am-intro", "1");
+      }
+    } catch (e) {}
+  })();
+</script>
 </head>
 <body>
 
@@ -31,9 +44,18 @@
   <symbol id="i-down" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 5v14m-6-6 6 6 6-6"/></symbol>
 </svg>
 
+<div class="intro" aria-hidden="true">
+  <div class="intro-inner">
+    <svg class="intro-mark" viewBox="0 0 64 64"><rect class="intro-box" x="1.5" y="1.5" width="61" height="61" rx="14" pathLength="1"/><text x="32" y="40" text-anchor="middle">AM</text></svg>
+    <p class="intro-line"><span class="intro-prompt">&gt;</span> <span class="intro-type">iniciando portfólio</span></p>
+    <div class="intro-bar"><span></span></div>
+  </div>
+</div>
+
 <a class="skip" href="#projetos">Pular para os projetos</a>
 
 <header class="top">
+  <span class="progress" aria-hidden="true"></span>
   <div class="wrap top-inner">
     <a class="brand" href="#inicio"><span class="brand-mark" aria-hidden="true">AM</span><span class="brand-name">André Martins</span></a>
     <nav aria-label="Seções">
@@ -46,35 +68,68 @@
 </header>
 
 <main id="inicio">
+  <canvas class="net" aria-hidden="true"></canvas>
 
   <!-- ABERTURA -->
   <section class="hero wrap">
     <div class="hero-text">
-      <p class="eyebrow">Desenvolvedor de Software Júnior · IA aplicada · São Paulo</p>
-      <h1>Eu uso <span class="hl">inteligência artificial</span> para construir software e automatizar trabalho repetitivo.</h1>
-      <p class="lede">Por dez anos resolvi problemas em laboratório e clínica veterinária. Hoje resolvo em código, com Python, TypeScript e Java, e com IA dentro dos produtos e no meu jeito de desenvolver. As decisões, a validação e a responsabilidade pelo resultado continuam sendo minhas.</p>
-      <div class="cta">
+      <p class="eyebrow a" style="--i:0"><span class="type" style="--n:58">Desenvolvedor de Software Júnior · IA aplicada · São Paulo</span></p>
+      <h1 class="headline">
+        <span class="w"><span style="--i:0">Eu</span></span>
+        <span class="w"><span style="--i:1">uso</span></span>
+        <span class="w"><span class="hl" style="--i:2">inteligência</span></span>
+        <span class="w"><span class="hl hl-2" style="--i:3">artificial</span></span>
+        <span class="w"><span style="--i:4">para</span></span>
+        <span class="w"><span style="--i:5">construir</span></span>
+        <span class="w"><span style="--i:6">software</span></span>
+        <span class="w"><span style="--i:7">e</span></span>
+        <span class="w"><span style="--i:8">automatizar</span></span>
+        <span class="w"><span style="--i:9">trabalho</span></span>
+        <span class="w"><span style="--i:10">repetitivo.</span></span>
+      </h1>
+      <p class="lede a" style="--i:5">Por dez anos resolvi problemas em laboratório e clínica veterinária. Hoje resolvo em código, com Python, TypeScript e Java, e com IA dentro dos produtos e no meu jeito de desenvolver. As decisões, a validação e a responsabilidade pelo resultado continuam sendo minhas.</p>
+      <div class="cta a" style="--i:7">
         <a class="btn btn-primary" href="#projetos">Ver projetos<svg class="i" aria-hidden="true"><use href="#i-down"/></svg></a>
         <a class="btn" href="https://www.linkedin.com/in/andre-smartins/" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-in"/></svg>LinkedIn<span class="sr"> (abre em nova aba)</span></a>
         <a class="btn" href="https://github.com/A-Martins96" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-gh"/></svg>GitHub<span class="sr"> (abre em nova aba)</span></a>
       </div>
     </div>
 
-    <aside class="ficha" aria-label="Ficha resumida">
-      <div class="ficha-head">
-        <span>Ficha de requisição</span>
-        <span class="mono">Nº 2026-11</span>
+    <div class="hero-art">
+      <div class="code-card" aria-hidden="true">
+        <div class="code-head"><i></i><i></i><i></i><span>andre.ts</span></div>
+<pre><code><span class="k">const</span> dev = {
+  stack: [<span class="s">"Python"</span>, <span class="s">"TS"</span>, <span class="s">"Java"</span>],
+  ia: <span class="b">true</span>,
+  valida: () =&gt; <span class="s">"sempre"</span>,
+};</code></pre>
       </div>
-      <dl>
-        <div><dt>Cargo buscado</dt><dd>Desenvolvedor Júnior · Python, TypeScript ou automação com IA</dd></div>
-        <div><dt>Stack</dt><dd>Python · TypeScript · Next.js · NestJS · Java · PostgreSQL</dd></div>
-        <div><dt>IA</dt><dd>LLMs locais e por API · Whisper · agentes de código</dd></div>
-        <div><dt>Formação</dt><dd>Análise e Desenvolvimento de Sistemas, UNINOVE (até dez/2027)</dd></div>
-        <div><dt>Modelo</dt><dd>Presencial, híbrido ou remoto</dd></div>
-        <div><dt>Status</dt><dd><span class="pill">Disponível</span></dd></div>
-      </dl>
-    </aside>
+      <aside class="ficha" aria-label="Ficha resumida">
+        <div class="ficha-head">
+          <span>Ficha de requisição</span>
+          <span class="mono">Nº 2026-11</span>
+        </div>
+        <dl>
+          <div><dt>Cargo buscado</dt><dd>Desenvolvedor Júnior · Python, TypeScript ou automação com IA</dd></div>
+          <div><dt>Stack</dt><dd>Python · TypeScript · Next.js · NestJS · Java · PostgreSQL</dd></div>
+          <div><dt>IA</dt><dd>LLMs locais e por API · Whisper · agentes de código</dd></div>
+          <div><dt>Formação</dt><dd>Análise e Desenvolvimento de Sistemas, UNINOVE (até dez/2027)</dd></div>
+          <div><dt>Modelo</dt><dd>Presencial, híbrido ou remoto</dd></div>
+          <div><dt>Status</dt><dd><span class="pill">Disponível</span></dd></div>
+        </dl>
+      </aside>
+      <span class="float-tag ft-1" aria-hidden="true"><i></i>Whisper local</span>
+      <span class="float-tag ft-2" aria-hidden="true"><i></i>LLM · Ollama</span>
+    </div>
   </section>
+
+  <!-- FAIXA DE TECNOLOGIAS (decorativa) -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <ul><li>Python</li><li>TypeScript</li><li>Java</li><li>Next.js</li><li>NestJS</li><li>React</li><li>FastAPI</li><li>PostgreSQL</li><li>Supabase</li><li>Prisma</li><li>Ollama</li><li>Whisper</li><li>XGBoost</li><li>Playwright</li><li>FFmpeg</li><li>GitHub Actions</li><li>Vercel</li></ul>
+      <ul><li>Python</li><li>TypeScript</li><li>Java</li><li>Next.js</li><li>NestJS</li><li>React</li><li>FastAPI</li><li>PostgreSQL</li><li>Supabase</li><li>Prisma</li><li>Ollama</li><li>Whisper</li><li>XGBoost</li><li>Playwright</li><li>FFmpeg</li><li>GitHub Actions</li><li>Vercel</li></ul>
+    </div>
+  </div>
 
   <!-- RESUMO EM NÚMEROS -->
   <section class="wrap resumo" aria-label="Resumo">
@@ -87,7 +142,7 @@
   </section>
 
   <!-- COMO USO IA -->
-  <section id="ia" class="wrap ia" aria-labelledby="titulo-ia">
+  <section id="ia" class="wrap ia" data-n="01" aria-labelledby="titulo-ia">
     <div class="sec-head">
       <p class="eyebrow">Como eu uso IA</p>
       <h2 id="titulo-ia">IA no produto, IA no processo, e regras para as duas</h2>
@@ -126,7 +181,7 @@
   </section>
 
   <!-- PROJETOS EM DESTAQUE -->
-  <section id="projetos" class="wrap projetos" aria-labelledby="titulo-projetos">
+  <section id="projetos" class="wrap projetos" data-n="02" aria-labelledby="titulo-projetos">
     <div class="sec-head">
       <p class="eyebrow">Projetos</p>
       <h2 id="titulo-projetos">Cinco casos, contados como um laudo</h2>
@@ -166,7 +221,7 @@
             <g class="cut"><rect x="194.3" y="18" width="39.5" height="176"/><text x="214" y="13" text-anchor="middle">corte 02</text></g>
             <g class="cut"><rect x="300.7" y="18" width="39.5" height="176"/><text x="320.5" y="13" text-anchor="middle">corte 03</text></g>
             <path class="area" d="M30.0 153.7 L33.0 149.9 L36.1 155.3 L39.1 150.7 L42.2 145.0 L45.2 141.9 L48.3 147.6 L51.3 132.0 L54.3 135.9 L57.4 138.2 L60.4 139.9 L63.5 131.0 L66.5 133.3 L69.5 144.0 L72.6 137.3 L75.6 142.2 L78.7 133.1 L81.7 136.1 L84.8 114.2 L87.8 89.4 L90.8 61.4 L93.9 34.4 L96.9 18.0 L100.0 23.3 L103.0 72.3 L106.1 104.8 L109.1 126.3 L112.1 158.6 L115.2 164.2 L118.2 166.3 L121.3 166.3 L124.3 174.2 L127.3 176.7 L130.4 162.6 L133.4 171.9 L136.5 175.1 L139.5 168.7 L142.6 171.3 L145.6 172.9 L148.6 160.2 L151.7 165.6 L154.7 163.4 L157.8 165.8 L160.8 148.5 L163.8 158.1 L166.9 144.2 L169.9 149.0 L173.0 150.8 L176.0 142.2 L179.1 143.7 L182.1 135.6 L185.1 136.0 L188.2 143.9 L191.2 141.5 L194.3 136.9 L197.3 142.8 L200.4 142.7 L203.4 133.4 L206.4 120.3 L209.5 102.2 L212.5 65.0 L215.6 35.6 L218.6 18.0 L221.6 18.0 L224.7 18.0 L227.7 35.6 L230.8 87.2 L233.8 123.2 L236.9 148.6 L239.9 160.7 L242.9 157.5 L246.0 171.3 L249.0 170.9 L252.1 163.7 L255.1 163.3 L258.2 162.2 L261.2 163.4 L264.2 164.8 L267.3 166.6 L270.3 167.9 L273.4 168.5 L276.4 176.7 L279.4 169.9 L282.5 167.5 L285.5 168.0 L288.6 162.6 L291.6 155.1 L294.7 151.8 L297.7 157.5 L300.7 142.8 L303.8 156.9 L306.8 147.6 L309.9 138.8 L312.9 132.2 L315.9 121.6 L319.0 78.9 L322.0 54.9 L325.1 18.3 L328.1 18.0 L331.2 24.7 L334.2 59.4 L337.2 80.3 L340.3 104.8 L343.3 132.2 L346.4 145.0 L349.4 147.1 L352.5 140.2 L355.5 142.8 L358.5 145.8 L361.6 144.6 L364.6 158.4 L367.7 150.3 L370.7 164.4 L373.7 169.1 L376.8 170.5 L379.8 173.6 L382.9 166.2 L385.9 162.6 L389.0 163.5 L392.0 176.7 L392 194 L30 194 Z"/>
-            <path class="curve" d="M30.0 153.7 L33.0 149.9 L36.1 155.3 L39.1 150.7 L42.2 145.0 L45.2 141.9 L48.3 147.6 L51.3 132.0 L54.3 135.9 L57.4 138.2 L60.4 139.9 L63.5 131.0 L66.5 133.3 L69.5 144.0 L72.6 137.3 L75.6 142.2 L78.7 133.1 L81.7 136.1 L84.8 114.2 L87.8 89.4 L90.8 61.4 L93.9 34.4 L96.9 18.0 L100.0 23.3 L103.0 72.3 L106.1 104.8 L109.1 126.3 L112.1 158.6 L115.2 164.2 L118.2 166.3 L121.3 166.3 L124.3 174.2 L127.3 176.7 L130.4 162.6 L133.4 171.9 L136.5 175.1 L139.5 168.7 L142.6 171.3 L145.6 172.9 L148.6 160.2 L151.7 165.6 L154.7 163.4 L157.8 165.8 L160.8 148.5 L163.8 158.1 L166.9 144.2 L169.9 149.0 L173.0 150.8 L176.0 142.2 L179.1 143.7 L182.1 135.6 L185.1 136.0 L188.2 143.9 L191.2 141.5 L194.3 136.9 L197.3 142.8 L200.4 142.7 L203.4 133.4 L206.4 120.3 L209.5 102.2 L212.5 65.0 L215.6 35.6 L218.6 18.0 L221.6 18.0 L224.7 18.0 L227.7 35.6 L230.8 87.2 L233.8 123.2 L236.9 148.6 L239.9 160.7 L242.9 157.5 L246.0 171.3 L249.0 170.9 L252.1 163.7 L255.1 163.3 L258.2 162.2 L261.2 163.4 L264.2 164.8 L267.3 166.6 L270.3 167.9 L273.4 168.5 L276.4 176.7 L279.4 169.9 L282.5 167.5 L285.5 168.0 L288.6 162.6 L291.6 155.1 L294.7 151.8 L297.7 157.5 L300.7 142.8 L303.8 156.9 L306.8 147.6 L309.9 138.8 L312.9 132.2 L315.9 121.6 L319.0 78.9 L322.0 54.9 L325.1 18.3 L328.1 18.0 L331.2 24.7 L334.2 59.4 L337.2 80.3 L340.3 104.8 L343.3 132.2 L346.4 145.0 L349.4 147.1 L352.5 140.2 L355.5 142.8 L358.5 145.8 L361.6 144.6 L364.6 158.4 L367.7 150.3 L370.7 164.4 L373.7 169.1 L376.8 170.5 L379.8 173.6 L382.9 166.2 L385.9 162.6 L389.0 163.5 L392.0 176.7"/>
+            <path class="curve" pathLength="1" d="M30.0 153.7 L33.0 149.9 L36.1 155.3 L39.1 150.7 L42.2 145.0 L45.2 141.9 L48.3 147.6 L51.3 132.0 L54.3 135.9 L57.4 138.2 L60.4 139.9 L63.5 131.0 L66.5 133.3 L69.5 144.0 L72.6 137.3 L75.6 142.2 L78.7 133.1 L81.7 136.1 L84.8 114.2 L87.8 89.4 L90.8 61.4 L93.9 34.4 L96.9 18.0 L100.0 23.3 L103.0 72.3 L106.1 104.8 L109.1 126.3 L112.1 158.6 L115.2 164.2 L118.2 166.3 L121.3 166.3 L124.3 174.2 L127.3 176.7 L130.4 162.6 L133.4 171.9 L136.5 175.1 L139.5 168.7 L142.6 171.3 L145.6 172.9 L148.6 160.2 L151.7 165.6 L154.7 163.4 L157.8 165.8 L160.8 148.5 L163.8 158.1 L166.9 144.2 L169.9 149.0 L173.0 150.8 L176.0 142.2 L179.1 143.7 L182.1 135.6 L185.1 136.0 L188.2 143.9 L191.2 141.5 L194.3 136.9 L197.3 142.8 L200.4 142.7 L203.4 133.4 L206.4 120.3 L209.5 102.2 L212.5 65.0 L215.6 35.6 L218.6 18.0 L221.6 18.0 L224.7 18.0 L227.7 35.6 L230.8 87.2 L233.8 123.2 L236.9 148.6 L239.9 160.7 L242.9 157.5 L246.0 171.3 L249.0 170.9 L252.1 163.7 L255.1 163.3 L258.2 162.2 L261.2 163.4 L264.2 164.8 L267.3 166.6 L270.3 167.9 L273.4 168.5 L276.4 176.7 L279.4 169.9 L282.5 167.5 L285.5 168.0 L288.6 162.6 L291.6 155.1 L294.7 151.8 L297.7 157.5 L300.7 142.8 L303.8 156.9 L306.8 147.6 L309.9 138.8 L312.9 132.2 L315.9 121.6 L319.0 78.9 L322.0 54.9 L325.1 18.3 L328.1 18.0 L331.2 24.7 L334.2 59.4 L337.2 80.3 L340.3 104.8 L343.3 132.2 L346.4 145.0 L349.4 147.1 L352.5 140.2 L355.5 142.8 L358.5 145.8 L361.6 144.6 L364.6 158.4 L367.7 150.3 L370.7 164.4 L373.7 169.1 L376.8 170.5 L379.8 173.6 L382.9 166.2 L385.9 162.6 L389.0 163.5 L392.0 176.7"/>
             <g class="dots"><circle cx="96.9" cy="18" r="3.5"/><circle cx="221.6" cy="18" r="3.5"/><circle cx="328.1" cy="18" r="3.5"/></g>
           </svg>
           <ol class="steps" aria-label="Como um corte é escolhido">
@@ -325,7 +380,7 @@
   </section>
 
   <!-- TRAJETÓRIA -->
-  <section id="trajetoria" class="wrap trajetoria" aria-labelledby="titulo-traj">
+  <section id="trajetoria" class="wrap trajetoria" data-n="03" aria-labelledby="titulo-traj">
     <div class="sec-head">
       <p class="eyebrow">Trajetória</p>
       <h2 id="titulo-traj">O que eu trago da área da saúde</h2>
@@ -353,6 +408,10 @@
     </div>
   </section>
 </main>
+
+<a class="to-top" href="#inicio" aria-label="Voltar ao topo">
+  <svg viewBox="0 0 48 48" aria-hidden="true"><circle class="ring-bg" cx="24" cy="24" r="22"/><circle class="ring" cx="24" cy="24" r="22" pathLength="1"/><path class="arrow" d="M24 31V17m-6 6 6-6 6 6"/></svg>
+</a>
 
 <footer class="wrap foot">
   <p>André Martins · São Paulo · 2026</p>
