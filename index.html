@@ -3,12 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>André Martins · Desenvolvedor de Software</title>
-<meta name="description" content="Desenvolvedor de Software Júnior em São Paulo. Python, Java, TypeScript e IA aplicada a processos reais.">
+<title>André Martins · Desenvolvedor de Software · IA aplicada e automação</title>
+<meta name="description" content="Desenvolvedor de Software Júnior em São Paulo. Python, TypeScript e Java, com inteligência artificial aplicada a produtos e automações reais.">
 <meta property="og:title" content="André Martins · Desenvolvedor de Software">
-<meta property="og:description" content="Dez anos resolvendo problemas em laboratório e clínica. Agora, em código.">
+<meta property="og:description" content="Software e automações com IA, validados como no laboratório: cinco projetos contados como um laudo.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="assets/fase-zero.jpg">
+<meta property="og:url" content="https://andre-smartins.vercel.app/">
+<meta property="og:image" content="https://andre-smartins.vercel.app/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://andre-smartins.vercel.app/">
+<meta name="theme-color" content="#0d7a69">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,700;112,800&family=Instrument+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -23,6 +30,7 @@
     <a class="brand" href="#inicio">André Martins</a>
     <nav aria-label="Seções">
       <a href="#projetos">Projetos</a>
+      <a href="#ia">IA</a>
       <a href="#trajetoria">Trajetória</a>
       <a href="#contato">Contato</a>
     </nav>
@@ -34,9 +42,9 @@
   <!-- ABERTURA -->
   <section class="hero wrap">
     <div class="hero-text">
-      <p class="eyebrow">Desenvolvedor de Software Júnior · São Paulo</p>
-      <h1>Por dez anos eu resolvi problemas em laboratório e clínica. Agora eu resolvo em código.</h1>
-      <p class="lede">Construo sistemas para problemas que conheço de perto, com Python, Java e TypeScript. Uso inteligência artificial como ferramenta de trabalho. As decisões, a validação e a responsabilidade pelo resultado são minhas.</p>
+      <p class="eyebrow">Desenvolvedor de Software Júnior · IA aplicada · São Paulo</p>
+      <h1>Eu uso inteligência artificial para construir software e automatizar trabalho repetitivo.</h1>
+      <p class="lede">Por dez anos resolvi problemas em laboratório e clínica veterinária. Hoje resolvo em código, com Python, TypeScript e Java, e com IA dentro dos produtos e no meu jeito de desenvolver. As decisões, a validação e a responsabilidade pelo resultado continuam sendo minhas.</p>
       <div class="cta">
         <a class="btn btn-primary" href="#projetos">Ver projetos</a>
         <a class="btn" href="https://www.linkedin.com/in/andre-smartins/" target="_blank" rel="noopener">LinkedIn</a>
@@ -50,8 +58,9 @@
         <span class="mono">Nº 2026-11</span>
       </div>
       <dl>
-        <div><dt>Cargo buscado</dt><dd>Desenvolvedor Júnior · Python, Java ou automação com IA</dd></div>
-        <div><dt>Stack principal</dt><dd>Python · Java/Spring · TypeScript · Next.js · PostgreSQL</dd></div>
+        <div><dt>Cargo buscado</dt><dd>Desenvolvedor Júnior · Python, TypeScript ou automação com IA</dd></div>
+        <div><dt>Stack</dt><dd>Python · TypeScript · Next.js · NestJS · Java · PostgreSQL</dd></div>
+        <div><dt>IA</dt><dd>LLMs locais e por API · Whisper · agentes de código</dd></div>
         <div><dt>Formação</dt><dd>Análise e Desenvolvimento de Sistemas, UNINOVE (até dez/2027)</dd></div>
         <div><dt>Modelo</dt><dd>Presencial, híbrido ou remoto</dd></div>
         <div><dt>Status</dt><dd><span class="pill">Disponível</span></dd></div>
@@ -59,212 +68,244 @@
     </aside>
   </section>
 
-  <!-- COMO EU TRABALHO -->
-  <section class="wrap principios" aria-labelledby="como">
-    <h2 id="como" class="sr">Como eu trabalho</h2>
-    <article>
-      <p class="mono tag">Hábito 1</p>
-      <h3>Entendo o problema antes do código</h3>
-      <p>Os meus melhores projetos nasceram de problemas que eu vi acontecer na operação: agenda duplicada, dado inconsistente, tarefa repetida.</p>
-    </article>
-    <article>
-      <p class="mono tag">Hábito 2</p>
-      <h3>Uso IA com critério</h3>
-      <p>A IA me deixa mais rápido para construir, revisar e testar ideias. Eu não aceito nenhuma linha que não saiba explicar.</p>
-    </article>
-    <article>
-      <p class="mono tag">Hábito 3</p>
-      <h3>Valido duas vezes</h3>
-      <p>No laboratório, nenhum resultado saía sem conferência. No código, isso vira testes, casos de borda e leitura do que foi gerado.</p>
-    </article>
+  <!-- RESUMO EM NÚMEROS -->
+  <section class="wrap resumo" aria-label="Resumo">
+    <dl>
+      <div><dt>5</dt><dd>projetos contados aqui, do acadêmico ao produto no ar</dd></div>
+      <div><dt>2</dt><dd>produtos públicos: Fase Zero e aesites.com.br</dd></div>
+      <div><dt>3</dt><dd>recursos de IA dentro dos produtos: transcrição, LLM editor e LLM explicador</dd></div>
+      <div><dt>10+</dt><dd>anos de rotina com dupla conferência na área da saúde</dd></div>
+    </dl>
+  </section>
+
+  <!-- COMO USO IA -->
+  <section id="ia" class="wrap ia" aria-labelledby="titulo-ia">
+    <div class="sec-head">
+      <p class="eyebrow">Como eu uso IA</p>
+      <h2 id="titulo-ia">IA no produto, IA no processo, e regras para as duas</h2>
+      <p class="sec-lede">Não é só usar um chat. Integro modelos dentro dos sistemas, trabalho com agentes de código no dia a dia e trato a saída da IA como trato um resultado de exame: só libero depois de conferir.</p>
+    </div>
+    <div class="ia-grid">
+      <article>
+        <p class="mono tag">Dentro do produto</p>
+        <h3>Modelos que fazem parte do sistema</h3>
+        <ul>
+          <li><strong>Whisper local</strong> transcreve lives e cortes, sem enviar áudio para fora do computador. <a href="#cortes-live">Cortes Live</a></li>
+          <li><strong>LLM local (Ollama)</strong> lê a fala de cada trecho e decide se ele vale um corte. <a href="#cortes-live">Cortes Live</a></li>
+          <li><strong>LLM explicador</strong> justifica cada estimativa usando só os números do modelo, com regras contra invenção. Troca entre OpenAI, DeepSeek e Ollama por configuração. <a href="#fis">FIS</a></li>
+        </ul>
+      </article>
+      <article>
+        <p class="mono tag">No desenvolvimento</p>
+        <h3>Agentes de código com contexto e revisão</h3>
+        <ul>
+          <li><strong>Agentes de código</strong> (Claude Code e Codex) com instruções por repositório em <span class="mono">AGENTS.md</span> e <span class="mono">CLAUDE.md</span>.</li>
+          <li><strong>Briefings e skills</strong> reutilizáveis para tarefas que se repetem, como produção de vídeos e peças de marca.</li>
+          <li><strong>Vídeos gerados por código</strong>: reels de divulgação escritos em HTML e renderizados a partir de um briefing. <a href="#ae">AE</a></li>
+        </ul>
+      </article>
+      <article class="regras">
+        <p class="mono tag">Minhas regras</p>
+        <h3>O que a IA não decide sozinha</h3>
+        <ol>
+          <li>As regras de negócio e as validações ficam no meu código, não no prompt.</li>
+          <li>Não aceito uma linha que eu não saiba explicar.</li>
+          <li>Todo recurso de IA tem plano B: sem o modelo, o sistema continua funcionando.</li>
+          <li>Teste antes de confiar. No laboratório, nenhum resultado saía sem conferência.</li>
+        </ol>
+      </article>
+    </div>
   </section>
 
   <!-- PROJETOS EM DESTAQUE -->
   <section id="projetos" class="wrap projetos" aria-labelledby="titulo-projetos">
     <div class="sec-head">
-      <p class="eyebrow">Projetos em destaque</p>
-      <h2 id="titulo-projetos">Quatro casos, contados como um laudo</h2>
+      <p class="eyebrow">Projetos</p>
+      <h2 id="titulo-projetos">Cinco casos, contados como um laudo</h2>
       <p class="sec-lede">Para cada projeto: o problema, o que eu construí, as decisões que tomei, como validei e o que a IA fez (e o que não fez).</p>
     </div>
 
-    <!-- CASO 01 -->
-    <article class="laudo" id="petshop">
-      <header class="laudo-head">
-        <span class="mono">Caso 01</span>
-        <span class="mono">SaaS · TypeScript · PostgreSQL</span>
-      </header>
-      <div class="laudo-body">
-        <div class="laudo-main">
-          <h3>Agendamento para petshops</h3>
-          <p class="laudo-sub">SaaS multiempresa de autoagendamento de banho, tosa e estética, com painel para o dono e a recepção.</p>
-          <dl class="campos">
-            <div><dt>Problema</dt><dd>Durante anos eu vi agenda no papel e no WhatsApp, horário duplicado e recepção sobrecarregada em clínicas e petshops.</dd></div>
-            <div><dt>Construí</dt><dd>Área do tutor para escolher serviço, pet e horário; painel com agenda, clientes, equipe, horários de funcionamento e preços por porte e pelagem; fila de mensagens com worker separado.</dd></div>
-            <div><dt>Decisões</dt><dd><ul>
-              <li>Todo acesso a dados passa por uma única função que já sabe de qual loja é a requisição. Uma loja não vê os dados de outra, mesmo se eu esquecer um filtro.</li>
-              <li>A consulta de vagas enxerga todos os agendamentos da loja, sem expor quem são os clientes.</li>
-              <li>Regras de porte, pelagem, preço e capacidade ficam no banco, configuradas por cada loja.</li>
-            </ul></dd></div>
-            <div><dt>Validação</dt><dd>Testes unitários e de integração rodando contra um PostgreSQL descartável. 13 documentos de arquitetura, banco, fluxos, permissões e regras de negócio.</dd></div>
-            <div><dt>Papel da IA</dt><dd>Discutir arquitetura, gerar partes do código e revisar. As regras de negócio vieram da minha experiência com a operação.</dd></div>
-          </dl>
-          <ul class="chips" aria-label="Tecnologias"><li>TypeScript</li><li>Next.js</li><li>PostgreSQL</li><li>Vitest</li><li>Multi-tenant</li></ul>
-          <p class="links"><a href="https://github.com/A-Martins96/saas-petshop" target="_blank" rel="noopener">Código no GitHub</a></p>
-        </div>
-        <figure class="visual" aria-label="Diagrama de isolamento por loja">
-          <div class="tenants">
-            <div class="loja">Loja A<span>recepção · tutores</span></div>
-            <div class="loja">Loja B<span>recepção · tutores</span></div>
-            <div class="loja">Loja C<span>recepção · tutores</span></div>
-          </div>
-          <div class="gate"><span class="mono">withTenant(lojaId)</span>uma única porta para os dados</div>
-          <div class="db">PostgreSQL<span>cada linha pertence a uma loja</span></div>
-          <figcaption>Como cada loja só enxerga os próprios dados.</figcaption>
-        </figure>
-      </div>
-    </article>
-
-    <!-- CASO 02 -->
-    <article class="laudo" id="fase-zero">
-      <header class="laudo-head">
-        <span class="mono">Caso 02</span>
-        <span class="mono">Produto no ar · Next.js · Supabase</span>
-      </header>
-      <div class="laudo-body">
-        <div class="laudo-main">
-          <h3>Fase Zero</h3>
-          <p class="laudo-sub">Plataforma em formato de jogo para aprender os fundamentos de TI do começo.</p>
-          <dl class="campos">
-            <div><dt>Problema</dt><dd>Na faculdade, vi muita gente desistir nos fundamentos (hardware, redes, lógica). Não por ser difícil, mas por ser desmotivador.</dd></div>
-            <div><dt>Construí</dt><dd>72 aulas, 54 atividades, 90 questões e 18 missões, com progresso individual, conquistas, avatar personalizável e ranking.</dd></div>
-            <div><dt>Decisões</dt><dd><ul>
-              <li>Login e dados no Supabase (Auth + PostgreSQL), com regras de progresso validadas no banco e não só na tela.</li>
-              <li>Erros viram pistas: o retorno de cada atividade ajuda a entender o que deu errado.</li>
-              <li>Mudanças de banco versionadas em migrações.</li>
-            </ul></dd></div>
-            <div><dt>Validação</dt><dd>16 arquivos de teste, 41 commits e o produto publicado na Vercel.</dd></div>
-            <div><dt>Papel da IA</dt><dd>Acelerar a interface e revisar o conteúdo. A sequência das aulas e o nível de cada missão foram decisões minhas, a partir das minhas próprias dificuldades.</dd></div>
-          </dl>
-          <ul class="chips" aria-label="Tecnologias"><li>Next.js</li><li>TypeScript</li><li>Supabase</li><li>PostgreSQL</li><li>Vercel</li></ul>
-          <p class="links"><a href="https://fasezero.vercel.app" target="_blank" rel="noopener">Abrir a plataforma</a><span class="muted">Código privado: é um produto em operação.</span></p>
-        </div>
-        <figure class="visual shot">
-          <img src="assets/fase-zero.jpg" alt="Tela inicial do Fase Zero com a primeira missão, Salve o computador" width="1366" height="641" loading="lazy">
-          <figcaption>Tela inicial, em fasezero.vercel.app.</figcaption>
-        </figure>
-      </div>
-    </article>
-
-    <!-- CASO 03 -->
+    <!-- CASO 01 · CORTES LIVE -->
     <article class="laudo" id="cortes-live">
       <header class="laudo-head">
-        <span class="mono">Caso 03</span>
-        <span class="mono">Automação · Python · Áudio e vídeo</span>
+        <span class="mono">Caso 01</span>
+        <span class="mono">Automação com IA · Python · Áudio e vídeo</span>
       </header>
       <div class="laudo-body">
         <div class="laudo-main">
           <h3>Cortes Live</h3>
-          <p class="laudo-sub">Automação local que encontra os melhores momentos de uma live e gera cortes verticais com legenda.</p>
+          <p class="laudo-sub">App local que analisa uma live, encontra os melhores momentos e entrega cortes verticais legendados, prontos para postar.</p>
           <dl class="campos">
             <div><dt>Problema</dt><dd>Uma live de quatro horas tem poucos minutos que valem um corte, e encontrar esses minutos à mão leva horas.</dd></div>
-            <div><dt>Construí</dt><dd>Um app que roda no computador, sem custo de serviço externo: cola o link, acompanha a fila e revisa os cortes antes de postar.</dd></div>
+            <div><dt>Construí</dt><dd>Um app para Windows que roda no próprio computador, sem custo de API: cola o link (live encerrada ou ao vivo), acompanha a fila, revisa os momentos, aprova, legenda e envia para TikTok, YouTube Shorts e Instagram Reels.</dd></div>
             <div><dt>Decisões</dt><dd><ul>
-              <li>Cada segundo recebe uma nota de 0 a 100 combinando volume, mudanças bruscas no som, ritmo do chat, palavras de reação e mudança de cena.</li>
-              <li>Os sinais são normalizados para aquele streamer, e o chat é adiantado alguns segundos porque reage depois do momento.</li>
-              <li>Os cortes começam e terminam nas pausas da fala, com contexto antes da reação.</li>
+              <li>Cada segundo recebe uma nota de 0 a 100 que combina volume, gritos e risadas, ritmo do chat, palavras de reação e mudança de cena, normalizada para aquele streamer.</li>
+              <li>Os sinais acham <em>onde</em> algo aconteceu. Um LLM local lê a fala do trecho e decide <em>se</em> vale: tem situação, desfecho e reação? Faz sentido sem contexto?</li>
+              <li>Sem o modelo instalado, tudo funciona só com os sinais. Se o PC desligar, os trabalhos retomam de onde pararam.</li>
             </ul></dd></div>
-            <div><dt>Validação</dt><dd>Testes de pontuação, layout, postagem e segurança do chat. Pesos ajustados testando em lives reais e assistindo os cortes gerados.</dd></div>
-            <div><dt>Papel da IA</dt><dd>Escolher bibliotecas, escrever partes do código e revisar. A definição de "bom momento" e os pesos foram meus.</dd></div>
+            <div><dt>Validação</dt><dd>Testes de pontuação, layout, divisão em partes, postagem e segurança do chat. Pesos ajustados rodando em lives reais e assistindo aos cortes gerados.</dd></div>
+            <div><dt>Papel da IA</dt><dd>No produto: transcrição com Whisper e o LLM editor. Na construção: agentes de código para escrever e revisar partes do sistema. A definição de "bom momento" e os pesos foram meus.</dd></div>
           </dl>
-          <ul class="chips" aria-label="Tecnologias"><li>Python</li><li>NumPy</li><li>SciPy</li><li>FFmpeg</li><li>Transcrição local</li></ul>
-          <p class="links"><a href="https://github.com/A-Martins96/cortes-live" target="_blank" rel="noopener">Código no GitHub</a></p>
+          <ul class="chips" aria-label="Tecnologias"><li>Python</li><li>FastAPI</li><li>FFmpeg</li><li>faster-whisper</li><li>Ollama</li><li>OpenCV</li><li>Playwright</li></ul>
+          <p class="links"><span class="muted">Código privado · demonstração em vídeo sob pedido</span></p>
         </div>
         <figure class="visual score" aria-label="Ilustração da nota por segundo de uma live">
           <svg id="score" viewBox="0 0 400 220" role="img" aria-labelledby="score-t">
             <title id="score-t">Curva de nota por segundo com três picos selecionados como cortes</title>
           </svg>
-          <figcaption>Ilustração: a nota de cada segundo e os picos que viram cortes.</figcaption>
+          <ol class="steps" aria-label="Como um corte é escolhido">
+            <li><span class="mono">01</span>Sinais<small>acham onde</small></li>
+            <li class="mine"><span class="mono">02</span>LLM local<small>decide se vale</small></li>
+            <li><span class="mono">03</span>Você<small>aprova e posta</small></li>
+          </ol>
+          <figcaption>Ilustração: a nota de cada segundo, os picos que viram candidatos e quem decide em cada etapa.</figcaption>
         </figure>
       </div>
     </article>
 
-    <!-- CASO 04 -->
-    <article class="laudo" id="orcamento-ia">
+    <!-- CASO 02 · FIS -->
+    <article class="laudo" id="fis">
       <header class="laudo-head">
-        <span class="mono">Caso 04</span>
-        <span class="mono">API · Java · Spring AI</span>
+        <span class="mono">Caso 02</span>
+        <span class="mono">Dados · Machine Learning · LLM</span>
       </header>
       <div class="laudo-body">
         <div class="laudo-main">
-          <h3>Orçamento IA</h3>
-          <p class="laudo-sub">API que registra receitas e despesas a partir de frases faladas, como "gastei 35 reais no almoço".</p>
+          <h3>Football Intelligence System</h3>
+          <p class="laudo-sub">Plataforma de análise de futebol que estima probabilidades, mostra o grau de confiança de cada estimativa e mede o próprio desempenho contra jogos passados.</p>
           <dl class="campos">
-            <div><dt>Problema</dt><dd>Anotar gastos é chato, e quem não anota perde o controle. Registrar deveria ser tão simples quanto falar.</dd></div>
-            <div><dt>Construí</dt><dd>Endpoints REST de transações e um endpoint de áudio: transcrição, modelo de linguagem com Tool Calling, validação e gravação no banco.</dd></div>
+            <div><dt>Problema</dt><dd>Análises esportivas costumam misturar opinião com número e quase nunca dizem o quanto são confiáveis. Eu queria estimativas com a incerteza à mostra e testadas contra jogos reais.</dd></div>
+            <div><dt>Construí</dt><dd>Um monorepo em quatro partes: núcleo matemático em TypeScript (métricas, modelo de Poisson com correção Dixon-Coles, nota de confiança de 0 a 100 e backtesting), API em NestJS com Prisma e PostgreSQL sincronizando seis fontes de dados, painel em Next.js e um serviço Python que treina Random Forest, XGBoost e LightGBM.</dd></div>
             <div><dt>Decisões</dt><dd><ul>
-              <li>A IA não grava nada sozinha. Ela escolhe a ferramenta; quem converte o valor, valida e salva é o meu código.</li>
-              <li>Interpretador local de reserva: a API continua funcionando sem chave ou com a IA fora do ar.</li>
-              <li>Valores no formato brasileiro: 35,90, 1.500 e 1.500,75.</li>
+              <li>O núcleo é a única fonte de verdade: a API, o backtest, o treino de ML e o modo demonstração usam exatamente o mesmo código.</li>
+              <li>Toda métrica usa só jogos anteriores ao início da partida, para não haver vazamento de dados no treino nem no teste.</li>
+              <li>O ensemble de ML só entra num mercado se for melhor que o modelo estatístico (Brier score) no período de validação.</li>
             </ul></dd></div>
-            <div><dt>Validação</dt><dd>Revisando o meu próprio código, encontrei três coisas que ele prometia e não fazia: a ferramenta não chegava ao modelo, o áudio não era transcrito e "50.5" virava 505. Corrigi as três e escrevi testes para cada uma.</dd></div>
-            <div><dt>Papel da IA</dt><dd>É parte do produto (Tool Calling e transcrição) e foi parte da construção. A revisão que encontrou as falhas foi minha.</dd></div>
+            <div><dt>Validação</dt><dd>22 testes automatizados no núcleo, backtesting walk-forward (acerto, retorno, maior queda e Brier) e validação temporal dos modelos de ML.</dd></div>
+            <div><dt>Papel da IA</dt><dd>No produto: um LLM explica cada estimativa usando somente os números do modelo, e uma explicação por regras assume quando a IA falha. Na construção: apoio nas integrações e na interface. A modelagem e as regras de validação foram minhas.</dd></div>
           </dl>
-          <ul class="chips" aria-label="Tecnologias"><li>Java</li><li>Spring Boot</li><li>Spring AI</li><li>JPA</li><li>JUnit</li></ul>
-          <p class="links"><a href="https://github.com/A-Martins96/ProjetoFinalDIO" target="_blank" rel="noopener">Código no GitHub</a></p>
+          <ul class="chips" aria-label="Tecnologias"><li>TypeScript</li><li>NestJS</li><li>Prisma</li><li>PostgreSQL</li><li>Next.js</li><li>Python</li><li>XGBoost</li><li>FastAPI</li></ul>
+          <p class="links"><span class="muted">Código privado · demonstração sob pedido</span></p>
         </div>
-        <figure class="visual flow" aria-label="Fluxo de um comando de voz">
-          <ol>
-            <li><span class="mono">01</span>Áudio<small>"gastei 35 reais no almoço"</small></li>
-            <li><span class="mono">02</span>Transcrição<small>voz vira texto</small></li>
-            <li><span class="mono">03</span>Modelo de linguagem<small>escolhe a ferramenta criarTransacao</small></li>
-            <li class="mine"><span class="mono">04</span>Meu código<small>converte o valor, valida e grava</small></li>
-            <li><span class="mono">05</span>Resposta<small>"Despesa de R$ 35,00 registrada"</small></li>
-          </ol>
-          <figcaption>O passo 04 é onde ficam as regras. A IA nunca grava direto.</figcaption>
+        <figure class="visual arch" aria-label="Arquitetura do FIS">
+          <div class="arch-in">
+            <span>6 fontes de dados</span>
+            <span>API NestJS · PostgreSQL</span>
+          </div>
+          <div class="arch-core"><span class="mono">packages/engine</span>Núcleo em TypeScript<small>única fonte de verdade · sem I/O · testado</small></div>
+          <div class="arch-out">
+            <span>Predições</span>
+            <span>Backtest</span>
+            <span>Dataset de ML<small>Python</small></span>
+            <span>Modo demo</span>
+          </div>
+          <div class="arch-llm"><span class="mono">LLM</span>explica usando só os números do núcleo<small>se falhar: explicação por regras</small></div>
+          <figcaption>Tudo o que o sistema mostra sai do mesmo núcleo. A IA só redige; ela não calcula nada.</figcaption>
         </figure>
       </div>
     </article>
-  </section>
 
-  <!-- MAIS PROJETOS -->
-  <section class="wrap mais" aria-labelledby="titulo-mais">
-    <div class="sec-head">
-      <p class="eyebrow">Mais projetos</p>
-      <h2 id="titulo-mais">Dados, produto e uso real</h2>
-    </div>
-    <div class="cards">
-      <article class="card">
-        <p class="mono tag">Dados · em uso na operação</p>
-        <h3>Dashboard operacional offline</h3>
-        <p>Indicadores de serviços, distância percorrida, sucesso e insucesso, motivos e zonas atendidas, com verificações que apontam inconsistências de cadastro. Foi usado no dia a dia da equipe onde eu trabalhava. Funciona sem internet porque os dados não podiam sair da máquina.</p>
-        <p class="muted small">Demonstração com dados fictícios sob pedido.</p>
-      </article>
-      <article class="card">
-        <p class="mono tag">Dados · modelagem estatística</p>
-        <h3>Análise de métricas de futebol</h3>
-        <p>Coleta de dados esportivos, métricas avançadas, modelos estatísticos e de machine learning, explicação de cada estimativa e backtesting para medir o desempenho dos modelos.</p>
-        <p class="muted small">TypeScript · NestJS · Next.js · Python (Random Forest, XGBoost) · PostgreSQL</p>
-      </article>
-      <article class="card">
-        <p class="mono tag">Produto · em uso</p>
-        <h3>App de finanças da família</h3>
-        <p>Lançamentos, contas recorrentes, formas de pagamento, agenda de vencimentos e lembretes por notificação, agendados no banco. Em uso pela família.</p>
-        <p class="muted small">React · TypeScript · Supabase · pg_cron · Vercel. Código e dados privados.</p>
-      </article>
-    </div>
-  </section>
+    <!-- CASO 03 · FASE ZERO -->
+    <article class="laudo" id="fase-zero">
+      <header class="laudo-head">
+        <span class="mono">Caso 03</span>
+        <span class="mono">Produto no ar · Next.js · Supabase</span>
+      </header>
+      <div class="laudo-body">
+        <div class="laudo-main">
+          <h3>Fase Zero</h3>
+          <p class="laudo-sub">Plataforma em formato de jogo para aprender os fundamentos de TI do começo, no ar para qualquer pessoa.</p>
+          <dl class="campos">
+            <div><dt>Problema</dt><dd>Na faculdade, vi muita gente desistir nos fundamentos (hardware, redes, lógica). Não por ser difícil, mas por ser desmotivador.</dd></div>
+            <div><dt>Construí</dt><dd>18 missões com 72 aulas, 54 atividades e 90 questões, simuladores, progresso individual, conquistas, estúdio de avatar, ranking, assinatura com Stripe e uma área pública com artigos, guias e glossário.</dd></div>
+            <div><dt>Decisões</dt><dd><ul>
+              <li>Login e dados no Supabase (Auth + PostgreSQL) com Row Level Security: progresso e prêmios são validados no banco, não só na tela.</li>
+              <li>Mudanças de banco versionadas em 12 migrações.</li>
+              <li>Um teste garante que a lista de itens do site e a do banco sejam idênticas.</li>
+            </ul></dd></div>
+            <div><dt>Validação</dt><dd>16 arquivos de teste, incluindo testes contra um PostgreSQL embutido (PGlite), 41 commits e o produto publicado na Vercel.</dd></div>
+            <div><dt>Papel da IA</dt><dd>Acelerar a interface e revisar o conteúdo. A sequência das aulas e o nível de cada missão foram decisões minhas, a partir das minhas próprias dificuldades.</dd></div>
+          </dl>
+          <ul class="chips" aria-label="Tecnologias"><li>Next.js</li><li>React</li><li>TypeScript</li><li>Supabase</li><li>PostgreSQL</li><li>Stripe</li><li>Vercel</li></ul>
+          <p class="links"><a href="https://fasezero.vercel.app" target="_blank" rel="noopener">Abrir a plataforma</a><span class="muted">Código privado: é um produto em operação.</span></p>
+        </div>
+        <figure class="visual shot">
+          <img src="assets/fase-zero.jpg" alt="Tela inicial do Fase Zero com a primeira missão, Salve o computador" width="1200" height="750" loading="lazy">
+          <figcaption>Tela inicial, em fasezero.vercel.app.</figcaption>
+        </figure>
+      </div>
+    </article>
 
-  <!-- SITES -->
-  <section class="wrap sites" aria-labelledby="titulo-sites">
-    <div class="sec-head">
-      <p class="eyebrow">Sites que criei</p>
-      <h2 id="titulo-sites">Do briefing à publicação</h2>
-    </div>
-    <ul class="site-list">
-      <li><strong>AE · Design &amp; Tecnologia</strong><span>Site institucional, identidade visual e carrossel para redes sociais</span><span class="mono">HTML · CSS · JS</span></li>
-      <li><strong>Lourdes Martins</strong><span>Site de atendimento psicopedagógico e cuidado emocional, publicado na Vercel</span><span class="mono">HTML · CSS · JS</span></li>
-      <li><strong>André Martins · Assistente Veterinário</strong><span>Site de atendimento domiciliar com publicação automática pelo GitHub Actions</span><span class="mono">React · Vite</span></li>
-    </ul>
+    <!-- CASO 04 · AE -->
+    <article class="laudo" id="ae">
+      <header class="laudo-head">
+        <span class="mono">Caso 04</span>
+        <span class="mono">Site no ar · Marca · CI/CD</span>
+      </header>
+      <div class="laudo-body">
+        <div class="laudo-main">
+          <h3>AE · Design &amp; Tecnologia</h3>
+          <p class="laudo-sub">Estúdio de criação de sites: marca, site institucional, peças para redes sociais e a esteira que publica tudo.</p>
+          <dl class="campos">
+            <div><dt>Problema</dt><dd>Pequenos negócios precisam de presença digital com cara profissional, sem o custo de uma agência.</dd></div>
+            <div><dt>Construí</dt><dd>A identidade visual completa (logo, ícones, paleta e manual), o site aesites.com.br com abertura animada, um carrossel de Instagram e banners gerados por script, e uma série de reels de divulgação feitos com código.</dd></div>
+            <div><dt>Decisões</dt><dd><ul>
+              <li>Site em HTML, CSS e JavaScript puros: carrega rápido e qualquer ajuste é simples.</li>
+              <li>Peças de redes sociais escritas em HTML e renderizadas para imagem com Python e Chrome headless: a identidade fica consistente e editável.</li>
+              <li>Publicação pelo GitHub Actions: cada mudança é validada (arquivos, âncoras, sintaxe), empacotada e só então enviada à Netlify, que é verificada em produção.</li>
+            </ul></dd></div>
+            <div><dt>Validação</dt><dd>CI em todo pull request e checagem HTTPS do endereço publicado depois de cada deploy.</dd></div>
+            <div><dt>Papel da IA</dt><dd>Agentes de código montaram a esteira de deploy em pull requests que eu revisei antes do merge. Os reels foram gerados com IA a partir de briefings que eu escrevi.</dd></div>
+          </dl>
+          <ul class="chips" aria-label="Tecnologias"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Python</li><li>Pillow</li><li>GitHub Actions</li><li>Netlify</li></ul>
+          <p class="links"><a href="https://aesites.com.br" target="_blank" rel="noopener">Abrir o site</a><span class="muted">Código privado.</span></p>
+        </div>
+        <figure class="visual shot">
+          <img src="assets/ae-site.jpg" alt="Página inicial do site da AE: Sites que fazem sua marca ser lembrada" width="1200" height="750" loading="lazy">
+          <ol class="steps" aria-label="Esteira de publicação">
+            <li><span class="mono">01</span>Pull request<small>revisado</small></li>
+            <li class="mine"><span class="mono">02</span>GitHub Actions<small>valida e empacota</small></li>
+            <li><span class="mono">03</span>Netlify<small>publica e confere</small></li>
+          </ol>
+          <figcaption>O site no ar e o caminho de cada mudança até ele.</figcaption>
+        </figure>
+      </div>
+    </article>
+
+    <!-- CASO 05 · ESTOQUE JAVA -->
+    <article class="laudo" id="estoque">
+      <header class="laudo-head">
+        <span class="mono">Caso 05</span>
+        <span class="mono">Acadêmico · Java · Orientação a objetos</span>
+      </header>
+      <div class="laudo-body">
+        <div class="laudo-main">
+          <h3>Controle de Estoque em Java</h3>
+          <p class="laudo-sub">Projeto do início do curso: cadastro, busca e remoção de produtos, com menu no terminal e uma janela em Java Swing.</p>
+          <dl class="campos">
+            <div><dt>Problema</dt><dd>Exercício da faculdade para praticar orientação a objetos com um caso real: controlar produtos, quantidades e preços.</dd></div>
+            <div><dt>Construí</dt><dd>Duas interfaces para o mesmo sistema, um menu no terminal e uma janela desktop, ambas usando a mesma classe de regras.</dd></div>
+            <div><dt>Decisões</dt><dd><ul>
+              <li><span class="mono">Produto</span> guarda os dados, <span class="mono">Estoque</span> concentra as regras e as telas só conversam com o <span class="mono">Estoque</span>.</li>
+              <li>A busca por ID fica num único método, reaproveitado pela remoção.</li>
+            </ul></dd></div>
+            <div><dt>Aprendi</dt><dd>Encapsulamento, coleções e a separação entre regra de negócio e interface, a mesma base que uso hoje nos outros projetos.</dd></div>
+            <div><dt>Próximos passos</dt><dd>Testes com JUnit, persistência em arquivo ou banco e validação de entrada (hoje, texto no campo de quantidade encerra o menu).</dd></div>
+          </dl>
+          <ul class="chips" aria-label="Tecnologias"><li>Java</li><li>POO</li><li>Swing</li><li>Collections</li></ul>
+          <p class="links"><a href="https://github.com/A-Martins96/controle-estoque-java" target="_blank" rel="noopener">Código no GitHub</a></p>
+        </div>
+        <figure class="visual classes" aria-label="Diagrama das classes do controle de estoque">
+          <div class="cls-ui">
+            <div class="cls"><b>Main</b><span>menu no terminal</span></div>
+            <div class="cls"><b>TelaEstoque</b><span>janela em Swing</span></div>
+          </div>
+          <div class="cls cls-core"><b>Estoque</b><span>ArrayList&lt;Produto&gt;</span><span>adicionar · listar · buscarPorId · remover</span></div>
+          <div class="cls cls-model"><b>Produto</b><span>id · nome · quantidade · preço</span></div>
+          <figcaption>Duas interfaces, uma única classe de regras.</figcaption>
+        </figure>
+      </div>
+    </article>
   </section>
 
   <!-- TRAJETÓRIA -->
@@ -275,19 +316,18 @@
       <p class="sec-lede">Dupla validação antes de liberar um resultado, padronização de processos, decisão sob pressão e conversa com pessoas de áreas diferentes. Na prática, isso vira código testado, dados confiáveis e atenção a quem vai usar o sistema.</p>
     </div>
     <ol class="timeline">
-      <li><span class="mono">2020–2022</span><div><strong>Técnico em veterinária · Provet</strong><p>Coleta, identificação e conferência de amostras em laboratório de alto volume.</p></div></li>
-      <li><span class="mono">2022–2025</span><div><strong>Enfermeiro veterinário · Querubim VET, Ferogastro, FAUSCS</strong><p>Internação, centro cirúrgico e endoscopia. Padronizei processos e treinei estagiários.</p></div></li>
+      <li><span class="mono">2016–2025</span><div><strong>Enfermeiro e técnico veterinário · ANCLIVEPA-SP, Provet, Querubim VET, Ferogastro, FAUSCS</strong><p>Internação, centro cirúrgico, endoscopia e laboratório de alto volume. Padronizei processos, treinei estagiários e apoiei a implantação de duas novas unidades.</p></div></li>
       <li><span class="mono">2025</span><div><strong>Início em Análise e Desenvolvimento de Sistemas · UNINOVE</strong><p>Java, Python e fundamentos. Primeiros projetos fora da sala de aula.</p></div></li>
-      <li><span class="mono">2025–2026</span><div><strong>Assistente de laboratório · Petlove</strong><p>Validação de resultados e criação do dashboard operacional usado pela equipe.</p></div></li>
+      <li><span class="mono">2025–2026</span><div><strong>Assistente de laboratório · Petlove</strong><p>Validação de resultados com dupla conferência e criação de um dashboard operacional offline, usado pela equipe no dia a dia.</p></div></li>
       <li class="now"><span class="mono">nov/2026</span><div><strong>Dedicação total ao desenvolvimento de software</strong><p>Buscando a primeira vaga como desenvolvedor júnior.</p></div></li>
     </ol>
-    <p class="certs"><span class="mono tag">Certificações</span> Java (DIO, 3 cursos) · Engenharia de Prompts, LLMs e Agentes (DIO) · IA com Gemini e Python (Santander Open Academy) · Dados com Python (Alura) · Desenvolvimento Web (DNC)</p>
+    <p class="certs"><span class="mono tag">Certificações</span> IA moderna, LLMs e agentes · Engenharia de prompts · IA na carreira (DIO) · Domine IA com Gemini e Python (Santander Open Academy) · Java, 3 cursos (DIO) · Imersão Dados com Python II (Alura) · Desenvolvimento Web (Escola DNC)</p>
   </section>
 
   <!-- CONTATO -->
   <section id="contato" class="wrap contato" aria-labelledby="titulo-contato">
     <h2 id="titulo-contato">Vamos conversar?</h2>
-    <p>Estou disponível para vagas de Desenvolvedor Júnior em São Paulo (presencial ou híbrido) ou remotas.</p>
+    <p>Estou disponível para vagas de Desenvolvedor Júnior (Python, TypeScript ou automação com IA) em São Paulo, presencial ou híbrido, ou remotas. Os projetos privados eu apresento em uma chamada, com o código aberto na tela.</p>
     <div class="cta">
       <a class="btn btn-primary" href="https://www.linkedin.com/in/andre-smartins/" target="_blank" rel="noopener">Falar pelo LinkedIn</a>
       <a class="btn" href="https://github.com/A-Martins96" target="_blank" rel="noopener">Ver o GitHub</a>
@@ -298,7 +338,7 @@
 
 <footer class="wrap foot">
   <p>André Martins · São Paulo · 2026</p>
-  <p class="muted">Feito à mão em HTML, CSS e JavaScript, com IA como assistente.</p>
+  <p class="muted">Feito em HTML, CSS e JavaScript, com IA como assistente.</p>
 </footer>
 
 <script src="script.js"></script>
