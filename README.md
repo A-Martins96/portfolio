@@ -1,10 +1,10 @@
 # Portfólio · André Martins
 
-Site estático (HTML, CSS e JavaScript, sem build) com os projetos em destaque, trajetória e contato.
+Site estático (HTML, CSS e JavaScript, sem build) com cinco estudos de caso, a forma como uso IA, trajetória e contato.
 
 ## Ver localmente
 ```bash
-python -m http.server 5180 --directory portfolio
+python -m http.server 5180
 ```
 Abra http://localhost:5180.
 
@@ -14,16 +14,20 @@ Abra http://localhost:5180.
 | `index.html` | Todo o conteúdo do site |
 | `style.css` | Visual, tema claro e escuro, versão para celular |
 | `script.js` | Desenha o gráfico ilustrativo do caso Cortes Live |
-| `assets/fase-zero.jpg` | Print da tela inicial do Fase Zero |
+| `assets/fase-zero.jpg`, `assets/ae-site.jpg` | Prints dos produtos no ar |
+| `assets/og.jpg` | Imagem de compartilhamento (LinkedIn, WhatsApp) |
+| `assets/favicon.svg` | Ícone da aba |
 
-## Antes de publicar
-- [ ] Tornar públicos `saas-petshop` e `cortes-live` (os links do site apontam para eles). Ver `../readmes/00-LEIA-PRIMEIRO.md`.
-- [ ] Rodar `mvn test` e fazer merge do PR #1 do ProjetoFinalDIO (o caso 04 descreve a versão corrigida).
-- [ ] Confirmar os sites da seção "Sites que criei" e, se quiser, adicionar o link de cada um.
-- [ ] Opcional: adicionar um e-mail profissional na seção de contato (comentário no `index.html`).
+## Projetos apresentados
+| Caso | Projeto | Repositório | Link público |
+|---|---|---|---|
+| 01 | Cortes Live | privado | demonstração sob pedido |
+| 02 | Football Intelligence System | privado | demonstração sob pedido |
+| 03 | Fase Zero | privado | https://fasezero.vercel.app |
+| 04 | AE · Design & Tecnologia | privado | https://aesites.com.br |
+| 05 | Controle de Estoque em Java | [público](https://github.com/A-Martins96/controle-estoque-java) | — |
 
-## Publicar na Vercel
-1. Crie um repositório público `portfolio` no GitHub com o conteúdo desta pasta.
-2. Na Vercel: Add New → Project → importe o repositório → Framework "Other" → Deploy.
-3. O endereço fica como `portfolio-xxx.vercel.app`; em Settings → Domains dá para trocar por um nome melhor.
-4. Coloque o link no LinkedIn (Dados de contato → Site → Portfólio) e no README do perfil do GitHub.
+## Publicação
+No ar em **https://andre-smartins.vercel.app**, pelo projeto `andre-smartins` na Vercel, ligado a este repositório: cada push na `main` publica de novo.
+
+Se mudar o endereço, atualize também `og:url`, `og:image` e `canonical` no `index.html`.
