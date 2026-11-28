@@ -11,12 +11,35 @@ Abra http://localhost:5180.
 ## Estrutura
 | Arquivo | Conteúdo |
 |---|---|
-| `index.html` | Todo o conteúdo do site |
-| `style.css` | Visual, tema claro e escuro, versão para celular |
-| `script.js` | Desenha o gráfico ilustrativo do caso Cortes Live |
+| `index.html` | Todo o conteúdo do site (o gráfico do caso Cortes Live é SVG estático) |
+| `style.css` | Visual escuro (azul-marinho + azul), Inter e JetBrains Mono, versão para celular |
+| `script.js` | Melhorias opcionais: destaca no menu a seção visível e revela os blocos ao rolar. Sem JavaScript, o site aparece inteiro |
 | `assets/fase-zero.jpg`, `assets/ae-site.jpg` | Prints dos produtos no ar |
-| `assets/og.jpg` | Imagem de compartilhamento (LinkedIn, WhatsApp) |
+| `assets/og.jpg` | Imagem de compartilhamento (LinkedIn, WhatsApp), gerada a partir de `../linkedin/arte.html?formato=og` |
 | `assets/favicon.svg` | Ícone da aba |
+
+## Paleta
+| Token | Cor | Uso |
+|---|---|---|
+| `--bg` | `#0a0f1c` | Fundo |
+| `--surface` | `#111a2e` | Cartões |
+| `--heading` / `--text` / `--muted` | `#f1f5f9` / `#cbd5e1` / `#94a3b8` | Títulos, texto, texto secundário |
+| `--accent` | `#60a5fa` | Destaques, links |
+| `--accent-strong` | `#2563eb` | Botão principal |
+| `--accent-2` | `#22d3ee` | Apoio (gradiente do título, cortes do gráfico) |
+| `--ok` | `#4ade80` | Status "Disponível" |
+
+Todo texto passa de 4.5:1 de contraste. `--faint` (`#64748b`) é só para setas e marcadores, nunca para texto.
+
+## Imagem de compartilhamento
+Renderizar (PowerShell, a partir da pasta LinkDin):
+```powershell
+& "C:\Program Files\Google\Chrome\Application\chrome.exe" --headless=new --hide-scrollbars --virtual-time-budget=6000 --window-size=1200,630 --screenshot="$PWD\og.png" "file:///$PWD/linkedin/arte.html?formato=og"
+```
+Depois converta `og.png` para `portfolio/assets/og.jpg` (1200x630).
+
+## E-mail de contato
+Para mostrar um e-mail, adicione na seção `#contato` do `index.html` um botão `<a class="btn" href="mailto:...">`.
 
 ## Projetos apresentados
 | Caso | Projeto | Repositório | Link público |
