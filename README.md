@@ -31,3 +31,11 @@ Abra http://localhost:5180.
 No ar em **https://andre-smartins.vercel.app**, pelo projeto `andre-smartins` na Vercel, ligado a este repositório: cada push na `main` publica de novo.
 
 Se mudar o endereço, atualize também `og:url`, `og:image` e `canonical` no `index.html`.
+
+## Autor
+
+**André Martins** · [Portfólio](https://andre-smartins.vercel.app) · [LinkedIn](https://www.linkedin.com/in/andre-smartins/) · [GitHub](https://github.com/A-Martins96)
+
+## Licença
+
+Código sob [MIT](LICENSE). Textos e imagens dos projetos são de André Martins.
